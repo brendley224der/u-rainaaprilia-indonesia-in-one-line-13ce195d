@@ -6,9 +6,9 @@ Entry for the make.fun bounty
 
 ## The line
 
-> Stand barefoot on a black-sand beach at dawn in Bali as fishermen haul in the night's catch, then eat it grilled with sambal an hour later — Indonesia doesn't ask you to visit, it dares you to stay.
+> Stand barefoot on a black-sand beach at dawn in Bali as fishermen haul in the night's catch, then taste it grilled with sambal an hour later — Indonesia doesn't ask you to visit, it dares you to stay.
 
-(198 characters, one line, at most 280 as required.)
+(200 characters, one line, at most 280 as required.)
 
 ## How it works
 
@@ -28,6 +28,8 @@ python3 main.py
   sand at dawn, fishermen hauling the catch, eating it grilled with
   sambal an hour later; second person, present tense, closing with a
   dare instead of a slogan.
+- **v3** — "eat it" → "taste it": the verb becomes a sensory invitation
+  (taste Indonesia), tightening the middle clause's rhythm.
 
 ## License
 
