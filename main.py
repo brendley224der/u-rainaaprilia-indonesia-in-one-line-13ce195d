@@ -15,13 +15,16 @@ Revision history (in-session):
   v2: one concrete scene the reader stands in, second person, present
       tense, with a taste (grilled catch with sambal) and a closing
       dare instead of a slogan.
+  v3: "eat it" -> "taste it" — the verb is now a sensory invitation
+      (the pitch is to taste Indonesia), not just consumption; also
+      tightens the middle clause's rhythm.
 """
 
 import os
 
 LINE = (
     "Stand barefoot on a black-sand beach at dawn in Bali as fishermen "
-    "haul in the night's catch, then eat it grilled with sambal an hour "
+    "haul in the night's catch, then taste it grilled with sambal an hour "
     "later \u2014 Indonesia doesn't ask you to visit, it dares you to stay."
 )
 
